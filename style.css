@@ -45,3 +45,8 @@
 .snow-photos{width:50%;margin-inline:auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:center}
 .snow-photos:has(>figure:only-child){grid-template-columns:1fr;width:calc(25% - 8px)}
 @media(max-width:480px){.snow-photos{width:90%;gap:12px}.snow-photos:has(>figure:only-child){width:50%}}
+
+.nav{font-family:"Diary WenKai","Kaiti SC",KaiTi,STKaiti,"Noto Serif CJK SC",serif;font-size:16px;letter-spacing:.04em}
+.nav a[aria-current="page"]{font-weight:700}
+@media(max-width:760px){.nav{font-size:14px}}
+@media(max-width:560px){.nav{font-size:13px}}
