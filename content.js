@@ -35,6 +35,57 @@ window.BLOG_CONTENT = {
     }
   },
   "stories": {
+    "snowman": {
+      "title": "爸妈的雪人换装记",
+      "date": "2026-12-14",
+      "credit": "女儿婧",
+      "photo": "snowman-3.jpg",
+      "sections": [
+        {
+          "text": "今天早上开组会，老板说又下雪了，我想起去年下雪时做过一个雪人。我讲起当时和一位师弟一起堆雪人的趣事，组里的人都乐了。",
+          "photos": [
+            {
+              "photo": "snowman-2.jpg",
+              "title": "婧堆的雪人",
+              "note": "这张照片的文件名标注为 2026 年 2 月 7 日。"
+            }
+          ]
+        },
+        {
+          "text": "会后，我正在办公室忙，接到了老妈的视频电话。映入眼帘的是两张喜悦的脸庞，老妈戴着口罩也掩藏不住兴奋。老妈说：“看！这是什么！”镜头一转，竟是一个雪人！（虽然有点丑，自诩审美不俗的我，还是忍不住吐槽了一下它的颜值。）",
+          "photos": [
+            {
+              "photo": "snowman-5.jpg",
+              "title": "视频电话里的爸妈"
+            }
+          ]
+        },
+        {
+          "text": "哈哈，原来爸妈出门遛弯，一时兴起堆了个雪人。两人兴致不浅，还把各自的御寒装备都穿到了雪人身上，来了个“换装小游戏”。",
+          "photos": [
+            {
+              "photo": "snowman-1.jpg",
+              "title": "堆雪人的过程"
+            },
+            {
+              "photo": "snowman-6.jpg",
+              "title": "换了装的雪人"
+            },
+            {
+              "photo": "snowman-3.jpg",
+              "title": "Ruixia 和雪人 · 合影"
+            },
+            {
+              "photo": "snowman-4.jpg",
+              "title": "Ruixia 和雪人 · 雪地留影"
+            }
+          ]
+        },
+        {
+          "text": "我想，有趣的娃背后，必定有一对有童心的爸妈！"
+        }
+      ]
+    },
     "avatar-origin": {
       "title": "首页头像的来历",
       "photo": "story-avatar-origin.jpg",
