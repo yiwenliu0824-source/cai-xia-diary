@@ -103,7 +103,7 @@ window.BLOG_CONTENT = {
       ]
     },
     "snowman": {
-      "title": "爸妈的雪人换装记",
+      "title": "雪人换装记",
       "date": "2026-12-14",
       "credit": "女儿婧",
       "photo": "snowman-3.jpg",
