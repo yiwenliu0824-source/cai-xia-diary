@@ -156,6 +156,10 @@ window.BLOG_CONTENT = {
   },
   "running": [
     {
+      "date": "2026-11-17",
+      "photos": ["run-20261117-01.jpg"]
+    },
+    {
       "date": "2026-11-02",
       "photos": [
         "run-20261102-01.jpg",
