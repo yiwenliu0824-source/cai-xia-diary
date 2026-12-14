@@ -155,6 +155,7 @@ window.BLOG_CONTENT = {
     },
     "avatar-origin": {
       "title": "首页头像的来历",
+      "afterword": {"credit":"女儿婧","text":"为了便于比较，我附上了爸妈近期的侧脸图。约16年过去了，面容并未有太大变化。","photos":[{"title":"Hongcai","photo":"avatar-origin-hongcai.jpg"},{"title":"Ruixia","photo":"avatar-origin-ruixia.jpg"}]},
       "photo": "story-avatar-origin.jpg",
       "manuscripts": [
         "story-avatar-manuscript.jpg"
