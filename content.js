@@ -105,7 +105,7 @@ window.BLOG_CONTENT = {
             {
               "photo": "snowman-2.jpg",
               "title": "婧堆的雪人",
-              "note": "这张照片的文件名标注为 2026 年 2 月 7 日。"
+              "note": "拍摄于2026年2月7日，丹麦Odense."
             }
           ]
         },
@@ -123,19 +123,19 @@ window.BLOG_CONTENT = {
           "photos": [
             {
               "photo": "snowman-1.jpg",
-              "title": "堆雪人的过程"
-            },
-            {
-              "photo": "snowman-6.jpg",
-              "title": "换了装的雪人"
-            },
-            {
-              "photo": "snowman-3.jpg",
-              "title": "Ruixia 和雪人 · 合影"
+              "title": "创作过程"
             },
             {
               "photo": "snowman-4.jpg",
-              "title": "Ruixia 和雪人 · 雪地留影"
+              "title": "瑞霞和雪人"
+            },
+            {
+              "photo": "snowman-6.jpg",
+              "title": "雪人装扮1"
+            },
+            {
+              "photo": "snowman-3.jpg",
+              "title": "雪人装扮2"
             }
           ]
         },

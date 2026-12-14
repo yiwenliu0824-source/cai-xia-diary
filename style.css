@@ -38,3 +38,10 @@
 .snow-meta,.snow-photos figcaption{color:#655f52;font-size:14px}.snow-story .story-body{margin:18px auto;padding-bottom:24px}.snow-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.snow-photos figure{margin:0}.snow-photos button{border:0;background:none;padding:0;width:100%}.snow-photos img{display:block;width:100%;height:auto;border-radius:12px}.snow-photos figcaption{margin-top:8px}.snow-photos small{display:block;margin-top:4px}@media(max-width:480px){.snow-photos{grid-template-columns:1fr}}
 
 .snow-story .story-copy p{white-space:pre-line}
+
+.story-gallery .memory-frame img{aspect-ratio:4/3;object-fit:cover}
+.story-gallery a[href="#/story/snowman"] img{object-position:center 73%}
+.story-detail .memory-frame{width:min(230px,50%)}
+.snow-photos{width:50%;margin-inline:auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:center}
+.snow-photos:has(>figure:only-child){grid-template-columns:1fr;width:calc(25% - 8px)}
+@media(max-width:480px){.snow-photos{width:90%;gap:12px}.snow-photos:has(>figure:only-child){width:50%}}
